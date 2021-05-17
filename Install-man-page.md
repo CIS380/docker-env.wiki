@@ -18,7 +18,7 @@ Then we can install the manpages in `docker-setup.sh`.
 apt-get install -y man man-db manpages-posix manpages-dev manpages-posix-dev
 ```
 
-## Acknowledge
+## Acknowledgment
 This page is mainly based on @hanjiexi's feedback on Piazza at 2021 Summer. Thank you for the great contribution.
 
 ## Reference
