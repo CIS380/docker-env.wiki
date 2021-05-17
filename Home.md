@@ -4,7 +4,7 @@ This document aims to explain the design and implementation of the docker enviro
 
 ## Docker Image
 
-This image is built from [Docker Official Images](https://hub.docker.com/_/ubuntu). It is a [minimal](https://wiki.ubuntu.com/Minimal) install of Ubuntu, so it only includes very limited packages by default. `man page`, `git`, and `Python` need to be installed separately. Also, by default, the image only has one root account. So a cit595 user is added to the image.
+This image is built from [Docker Official Images](https://hub.docker.com/_/ubuntu). It is a [minimal](https://wiki.ubuntu.com/Minimal) install of Ubuntu, so it only includes very limited packages by default. `man page`, `git`, and `Python` need to be installed separately. Moreover, by default, the image only has one root account, so a cit595 user is added to the image.
 
 ## Usage
 ### Preparations
