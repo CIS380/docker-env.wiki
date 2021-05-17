@@ -16,3 +16,10 @@ This document aims to explain the design and implementation of the docker enviro
 
 ### All Future Log-ins
 Just open your course projects folder, and run `docker-compose run mcit bash`.
+
+## Container Image
+
+This image is built from [Docker Official Images](https://hub.docker.com/_/ubuntu). It is a [minimal](https://wiki.ubuntu.com/Minimal) install of Ubuntu, so it only includes very limited packages by default. `man page`, `git`, and `Python` need to be installed separately.
+
+
+
