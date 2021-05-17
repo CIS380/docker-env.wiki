@@ -26,7 +26,7 @@ The above changes do the following:
 
 The UID and GID need to match those of the Linux host to prevent annoying permissions problems in the shared /vagrant folder — all actions taken inside the /vagrant folder will be seen by the host as having been done by the host user because the UID and GID of the guest will be mapped to those of the host user.
 
-## Acknowledge
+## Acknowledgment
 This page is mainly based on @hanjiexi's feedback on Piazza at 2021 Summer. Thank you for the great contribution.
 
 ## Reference:
